@@ -10,6 +10,7 @@ import MediaAbout from '@/components/sections/about/MediaAbout';
 import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
 import ProductCardThree from '@/components/sections/product/ProductCardThree';
 import TestimonialCardOne from '@/components/sections/testimonial/TestimonialCardOne';
+import { Sparkles, Wheat, Cake } from 'lucide-react';
 
 export default function LandingPage() {
   return (
@@ -124,21 +125,21 @@ export default function LandingPage() {
           description: "We source only premium, fresh ingredients to ensure superior taste and quality in every product.",
           imageSrc: "http://img.b2bpic.net/free-photo/chef-with-bunch-carrots-showing-thumbs-up_329181-673.jpg",
           imageAlt: "Basket of fresh farm ingredients",
-          buttonIcon: "Sparkles",
+          buttonIcon: Sparkles,
         },
         {
           title: "Artisanal Craftsmanship",
           description: "Our experienced bakers use traditional techniques and a passion for perfection in every batch.",
           imageSrc: "http://img.b2bpic.net/free-photo/close-up-person-with-knife-cutting-dough_23-2148296905.jpg",
           imageAlt: "Baker kneading dough by hand",
-          buttonIcon: "Wheat",
+          buttonIcon: Wheat,
         },
         {
           title: "Custom Creations",
           description: "From bespoke wedding cakes to personalized desserts, we bring your sweet visions to life.",
           imageSrc: "http://img.b2bpic.net/free-photo/delicious-sweet-buffet-with-cupcakes-cakepops-cookiies-glasses-other-desserts_501050-532.jpg",
           imageAlt: "Beautifully decorated custom cake",
-          buttonIcon: "Cake",
+          buttonIcon: Cake,
         },
       ]}
       title="Why Choose Sweet Delights?"
